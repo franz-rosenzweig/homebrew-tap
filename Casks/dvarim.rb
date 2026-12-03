@@ -1,6 +1,6 @@
 cask "dvarim" do
-  version "0.2.4"
-  sha256 "bec86a6a6c1e5883ffe7b7cf97b9548b6a068b5e8a0084e9629d21a3cd15f966"
+  version "0.2.5"
+  sha256 "820d7ee04d78c8d101c9cc1137db5daf54893e55a3ea1a629efaf823da585a32"
 
   url "https://github.com/franz-rosenzweig/dvarim/releases/download/v#{version}/Dvarim-#{version}-mac.zip"
   name "Dvarim"
