@@ -1,6 +1,6 @@
 cask "binah" do
-  version "0.2.3"
-  sha256 "aa4417b6a70c069d03386d8ec942479953c429e21f9e34184b3d0a951c574e53"
+  version "0.3.0"
+  sha256 "c4c242f25170a486c0df8ffff81eaeb52313209ca21cc72c548b72c7b072befa"
 
   url "https://github.com/franz-rosenzweig/binah/releases/download/v#{version}/Binah-#{version}-mac.zip"
   name "Binah"
