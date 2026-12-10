@@ -1,6 +1,6 @@
 cask "moshe" do
-  version "0.5.6"
-  sha256 "f2c5a63db5c457800bf043524f827aea9aeda304c1994be93a00781018a55838"
+  version "0.5.7"
+  sha256 "9045ac6f7ce5046812ec4cfe7bf62897d7c72df3d47ecf30f96fbd2e932726af"
 
   url "https://github.com/franz-rosenzweig/moshe/releases/download/v#{version}/Moshe-#{version}-mac.zip"
   name "Moshe"
