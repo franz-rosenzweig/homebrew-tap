@@ -1,6 +1,6 @@
 cask "music-toolbox" do
-  version "0.7.3"
-  sha256 "842a29bde39c9a26209046f9ce9d466ec5d193d39829e635bc9485441d7dbef9"
+  version "0.7.4"
+  sha256 "9bd6b5f2fa20be7cd5a984574f5a3f8a5d88aead2e13fe7b25a4ab12fa4b8207"
 
   url "https://github.com/franz-rosenzweig/music-toolbox/releases/download/v#{version}/MusicToolbox-#{version}-mac.zip"
   name "Music Toolbox"
