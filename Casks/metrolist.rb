@@ -1,9 +1,9 @@
 cask "metrolist" do
   arch arm: "arm64", intel: "x64"
 
-  version "14.1.0"
-  sha256 arm:   "add45f6e798421b6f91aa87a413fae4b836b287d4e4087982772a22bf2c88fc2",
-         intel: "3223fc39446538b9e481487edc646f5cf177482c42cdf19d34db97429fce7f7e"
+  version "14.2.0"
+  sha256 arm:   "ac68590bf52ebdcab1b1d961eff6a63397be4455767206de3a08de17c0a348ce",
+         intel: "b2cecf5de856604d70c8d563570058955a8918b90730424d7bf9125cda13ef26"
 
   url "https://github.com/MetrolistGroup/Metrolist/releases/download/v#{version}/metrolist-desktop-macos-#{arch}-#{version}.dmg"
   name "Metrolist"
